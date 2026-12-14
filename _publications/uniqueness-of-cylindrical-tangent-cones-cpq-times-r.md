@@ -7,7 +7,7 @@ collaborators:
   - "Benjy Firester"
   - "Raphael Tsiamis"
 status: "Calc. Var. 65, 165 (2026)"
-date: 2026-01-01
+date: 2025-07-30
 doi: "https://doi.org/10.1007/s00526-025-03238-5"
 permalink: /publication/uniqueness-of-cylindrical-tangent-cones-cpq-times-r
 ---
