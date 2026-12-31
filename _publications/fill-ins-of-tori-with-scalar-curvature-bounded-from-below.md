@@ -4,7 +4,7 @@ collection: publications
 category: publications
 sort_order: 9
 date: 2024-11-22
-status: "Int. Math. Res. Not. (2026), rnag318"
+status: "Int. Math. Res. Not. (2026), no. 24"
 doi: "https://doi.org/10.1093/imrn/rnag318"
 permalink: /publication/fill-ins-of-tori-with-scalar-curvature-bounded-from-below
 ---
