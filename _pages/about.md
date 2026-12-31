@@ -20,7 +20,7 @@ redirect_from:
 
 <section class="home-research" aria-labelledby="research-heading">
   <h2 id="research-heading">Research</h2>
-  <p>My research lies in geometric analysis and differential geometry. I study how curvature conditions shape the global geometry and topology of manifolds. I am interested in questions involving scalar curvature, minimal hypersurfaces and other geometric variational problems.</p>
+  <p>I am interested in geometric structures.</p>
 </section>
 
 You can find my [Publications](/publications/), [Talks](/talks/), [Teaching](/teaching/), and [CV](/cv/) here.
