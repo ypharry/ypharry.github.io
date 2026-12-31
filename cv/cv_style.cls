@@ -46,7 +46,7 @@
     #3\\ %building
     \vspace{1em} 
     #4 \\ %email
-    #5 \\ %website
+    \if\relax\detokenize{#5}\relax\else #5 \\\fi %website
 }
 
 % Command to produce your name, nice and big
