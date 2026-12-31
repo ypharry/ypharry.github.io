@@ -20,7 +20,7 @@ redirect_from:
 
 <section class="home-research" aria-labelledby="research-heading">
   <h2 id="research-heading">Research</h2>
-  <p>I am interested in geometric structures.</p>
+  <p>I am interested in geometric structures and the interplay between geometry and analysis. A recurring theme in my research is understanding when geometric constraints lead to rigidity and when they allow for flexibility. I also study singularities arising in geometric variational problems.</p>
 </section>
 
 You can find my [Publications](/publications/), [Talks](/talks/), [Teaching](/teaching/), and [CV](/cv/) here.
