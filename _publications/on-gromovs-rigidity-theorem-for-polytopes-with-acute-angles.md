@@ -5,7 +5,7 @@ category: publications
 sort_order: 12
 collaborators:
   - "Simon Brendle"
-status: "J. reine angew. Math. (2025)"
+status: "J. Reine Angew. Math. (2025)"
 date: 2023-08-15
 doi: "https://doi.org/10.1515/crelle-2025-0048"
 permalink: /publication/on-gromovs-rigidity-theorem-for-polytopes-with-acute-angles
